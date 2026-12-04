@@ -16,6 +16,10 @@ We connect to VPN servers in cities around the world and run speed tests on a fi
 - 📝 **[Blog and monthly reports](https://vpnspeeddata.com/blog/)**: what changed each month, with the data behind it ([RSS](https://vpnspeeddata.com/blog/feed.xml))
 - ❓ **[What is a VPN?](https://vpnspeeddata.com/what-is-a-vpn/)**: a plain-English explainer
 
+### Open data
+
+📂 **[vpn-speed-data](https://github.com/VpnSpeedData/vpn-speed-data)**: our measured speeds as CSV, one row per VPN per city (30-day medians), updated daily. Free to reuse under CC BY 4.0, just credit and link [vpnspeeddata.com](https://vpnspeeddata.com/).
+
 ### How we test
 
 - Tests run automatically from a dedicated server, at fixed intervals around the clock
